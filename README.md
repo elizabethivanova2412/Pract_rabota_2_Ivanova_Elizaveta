@@ -72,9 +72,9 @@
 #include <string.h>
 
 struct Student {
-    char name[50];   // Имя студента
-    int age;         // Возраст
-    float grade;     // Средний балл
+    char name[50];   
+    int age;       
+    float grade;     
 };
 
 void addStudent(struct Student *s, const char *name, int age, float grade);
@@ -89,9 +89,9 @@ void printStudent(const struct Student *s);
 #include "student.h"
 
 void addStudent(struct Student *s, const char *name, int age, float grade) {
-    strcpy(s->name, name);  // Копируем имя
-    s->age = age;           // Записываем возраст
-    s->grade = grade;       // Записываем средний балл
+    strcpy(s->name, name);  
+    s->age = age;           
+    s->grade = grade;     
 }
 
 void printStudent(const struct Student *s) {
@@ -169,11 +169,11 @@ int generateNumber(int lower, int upper) {
 
 int checkGuess(int target, int guess) {
     if (guess == target) {
-        return 0;        // Угадал
+        return 0;        
     } else if (guess < target) {
-        return -1;       // Мало
+        return -1;      
     } else {
-        return 1;        // Много
+        return 1;        
     }
 }
 ```
