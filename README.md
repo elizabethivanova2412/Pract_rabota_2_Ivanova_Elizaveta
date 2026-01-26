@@ -1,6 +1,8 @@
 # Практическая работа 2 – Многофайловые проекты
 ФИО: Иванова Елизавета Алексеевна 
+
 Курс: 1
+
 Группа: 1об_ПОО/25
 
 ## Цель работы:
@@ -238,4 +240,6 @@ clean:
 
 ## Результаты выполненной работы
 Задача 1:
-
+![Выполнение программы](https://raw.githubusercontent.com/elizabethivanova2412/Pract_rabota_2_Ivanova_Elizaveta/main/задача-1.png)
+Задача 2:
+![Выполнение программы](https://raw.githubusercontent.com/elizabethivanova2412/Pract_rabota_2_Ivanova_Elizaveta/main/задача-2.png)
